@@ -1,0 +1,454 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0640DEAA656DE37ECBCFDB6A /* GlyphLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0D88E7A111D6F664AB1A283 /* GlyphLabView.swift */; };
+		1F793CA8B4D56182FB42E609 /* TextStudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EDC9371E30FD61508490E13 /* TextStudioView.swift */; };
+		256F93A77BE10006CF8BC4F4 /* GlyphMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7818649D1FA6F061D2DA9556 /* GlyphMetrics.swift */; };
+		34F592D977A111946A12444B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760920096D27ED4C4F114EF9 /* ContentView.swift */; };
+		49100368848F9997EC185598 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1BB7F69F8FAF746D38F5097E /* Assets.xcassets */; };
+		4BB39AA95FC38A4912C85290 /* PathTextCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42163F209401EF6D12353D15 /* PathTextCanvas.swift */; };
+		4FAE70AE7105A05CC7EF565F /* FontStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB299AA58A322CCD3E8C957D /* FontStyle.swift */; };
+		5F672889CB00DAE066F665B1 /* PathTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B209B4FD6F48F8CCD962511 /* PathTextView.swift */; };
+		6E73611C48FAE43F9383FEE2 /* GlyphLabViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B287C8A60121AB3DDEE5E4F /* GlyphLabViewModel.swift */; };
+		6F8025BEDDB81914EC1687DD /* PathSampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = E263ACED03E051733C655848 /* PathSampler.swift */; };
+		8C2AF11029B722EDF812F246 /* CoreTextCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31F7DD2A0AE2CEB4B9399F6D /* CoreTextCanvas.swift */; };
+		97E37ABBB84073735DB0956D /* PathTextViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A36A5C7CFFB9A20789010EA /* PathTextViewModel.swift */; };
+		9C7975289653DEE9F6FE9498 /* TypographyLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FE89158A058B6FBE6E78E6E /* TypographyLabApp.swift */; };
+		AA75BFAD67D996A7D0B44E4C /* ColumnCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E91FB8877B43B02BE53E889 /* ColumnCanvas.swift */; };
+		AA918C18B08DFE46FE8A39D6 /* ColumnLayoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EB5CA1E38EF6B5C93F9E012 /* ColumnLayoutView.swift */; };
+		DD3E899447031262C074F7F1 /* TextStudioViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB043425F56D0114625FD827 /* TextStudioViewModel.swift */; };
+		E51C5EF96568C7FADAF503F6 /* GlyphCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21910FF40D55105E5E9885E0 /* GlyphCanvas.swift */; };
+		EA43948499EC94AE342D1EA4 /* ColumnLayoutViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFA3226E6579521E5F41C7B /* ColumnLayoutViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0B209B4FD6F48F8CCD962511 /* PathTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PathTextView.swift; sourceTree = "<group>"; };
+		1BB7F69F8FAF746D38F5097E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		21910FF40D55105E5E9885E0 /* GlyphCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlyphCanvas.swift; sourceTree = "<group>"; };
+		2EB5CA1E38EF6B5C93F9E012 /* ColumnLayoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColumnLayoutView.swift; sourceTree = "<group>"; };
+		31F7DD2A0AE2CEB4B9399F6D /* CoreTextCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreTextCanvas.swift; sourceTree = "<group>"; };
+		3BFA3226E6579521E5F41C7B /* ColumnLayoutViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColumnLayoutViewModel.swift; sourceTree = "<group>"; };
+		3E91FB8877B43B02BE53E889 /* ColumnCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColumnCanvas.swift; sourceTree = "<group>"; };
+		42163F209401EF6D12353D15 /* PathTextCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PathTextCanvas.swift; sourceTree = "<group>"; };
+		53F52804C398132D86A832C2 /* TypographyLab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TypographyLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6DC8557A89EE002859E5E218 /* TypographyLab.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TypographyLab.entitlements; sourceTree = "<group>"; };
+		760920096D27ED4C4F114EF9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		7818649D1FA6F061D2DA9556 /* GlyphMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlyphMetrics.swift; sourceTree = "<group>"; };
+		7B287C8A60121AB3DDEE5E4F /* GlyphLabViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlyphLabViewModel.swift; sourceTree = "<group>"; };
+		8EDC9371E30FD61508490E13 /* TextStudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextStudioView.swift; sourceTree = "<group>"; };
+		8FE89158A058B6FBE6E78E6E /* TypographyLabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypographyLabApp.swift; sourceTree = "<group>"; };
+		9A36A5C7CFFB9A20789010EA /* PathTextViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PathTextViewModel.swift; sourceTree = "<group>"; };
+		A41A79EF1AFD99B9C433EF9F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AB043425F56D0114625FD827 /* TextStudioViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextStudioViewModel.swift; sourceTree = "<group>"; };
+		AB299AA58A322CCD3E8C957D /* FontStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontStyle.swift; sourceTree = "<group>"; };
+		E0D88E7A111D6F664AB1A283 /* GlyphLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlyphLabView.swift; sourceTree = "<group>"; };
+		E263ACED03E051733C655848 /* PathSampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PathSampler.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		141745BC4D555573326FA9CE /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8FE89158A058B6FBE6E78E6E /* TypographyLabApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		1F3A5C6663E618413C64D8B2 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				3BFA3226E6579521E5F41C7B /* ColumnLayoutViewModel.swift */,
+				7B287C8A60121AB3DDEE5E4F /* GlyphLabViewModel.swift */,
+				9A36A5C7CFFB9A20789010EA /* PathTextViewModel.swift */,
+				AB043425F56D0114625FD827 /* TextStudioViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		4A6C786806DA2D4B47EED82A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				760920096D27ED4C4F114EF9 /* ContentView.swift */,
+				8BC4E52E3CC02F16BE57F97D /* ColumnLayout */,
+				98233A24D2DA5FC801173AA2 /* GlyphLab */,
+				A8DA4FD3FD756F61C5D845F2 /* PathText */,
+				D4A7AEF83D57E02FE5127CA3 /* TextStudio */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4BC3B65158A31715495CB257 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AB299AA58A322CCD3E8C957D /* FontStyle.swift */,
+				7818649D1FA6F061D2DA9556 /* GlyphMetrics.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5A1F565F929DF2DEAC05E116 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1BB7F69F8FAF746D38F5097E /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8BC4E52E3CC02F16BE57F97D /* ColumnLayout */ = {
+			isa = PBXGroup;
+			children = (
+				3E91FB8877B43B02BE53E889 /* ColumnCanvas.swift */,
+				2EB5CA1E38EF6B5C93F9E012 /* ColumnLayoutView.swift */,
+			);
+			path = ColumnLayout;
+			sourceTree = "<group>";
+		};
+		98233A24D2DA5FC801173AA2 /* GlyphLab */ = {
+			isa = PBXGroup;
+			children = (
+				21910FF40D55105E5E9885E0 /* GlyphCanvas.swift */,
+				E0D88E7A111D6F664AB1A283 /* GlyphLabView.swift */,
+			);
+			path = GlyphLab;
+			sourceTree = "<group>";
+		};
+		A0DE29A0D6CB84486621CD6A /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				E263ACED03E051733C655848 /* PathSampler.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		A8DA4FD3FD756F61C5D845F2 /* PathText */ = {
+			isa = PBXGroup;
+			children = (
+				42163F209401EF6D12353D15 /* PathTextCanvas.swift */,
+				0B209B4FD6F48F8CCD962511 /* PathTextView.swift */,
+			);
+			path = PathText;
+			sourceTree = "<group>";
+		};
+		CD71ACA48355C251893A1C1E = {
+			isa = PBXGroup;
+			children = (
+				F09F17779BD42241EF2F865C /* TypographyLab */,
+				E72EC415942DEA903134FA9B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D4A7AEF83D57E02FE5127CA3 /* TextStudio */ = {
+			isa = PBXGroup;
+			children = (
+				31F7DD2A0AE2CEB4B9399F6D /* CoreTextCanvas.swift */,
+				8EDC9371E30FD61508490E13 /* TextStudioView.swift */,
+			);
+			path = TextStudio;
+			sourceTree = "<group>";
+		};
+		E72EC415942DEA903134FA9B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				53F52804C398132D86A832C2 /* TypographyLab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F09F17779BD42241EF2F865C /* TypographyLab */ = {
+			isa = PBXGroup;
+			children = (
+				A41A79EF1AFD99B9C433EF9F /* Info.plist */,
+				6DC8557A89EE002859E5E218 /* TypographyLab.entitlements */,
+				141745BC4D555573326FA9CE /* App */,
+				A0DE29A0D6CB84486621CD6A /* Helpers */,
+				4BC3B65158A31715495CB257 /* Models */,
+				5A1F565F929DF2DEAC05E116 /* Resources */,
+				1F3A5C6663E618413C64D8B2 /* ViewModels */,
+				4A6C786806DA2D4B47EED82A /* Views */,
+			);
+			path = TypographyLab;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A0D0229960A9EAE9C4A5C712 /* TypographyLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D9195F2A9C22D9A3BB813D7F /* Build configuration list for PBXNativeTarget "TypographyLab" */;
+			buildPhases = (
+				68120A9821CBD1C73882086A /* Sources */,
+				3940078566A011D38505D9FA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TypographyLab;
+			packageProductDependencies = (
+			);
+			productName = TypographyLab;
+			productReference = 53F52804C398132D86A832C2 /* TypographyLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		170DD8408B15B1B083C667B7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A0D0229960A9EAE9C4A5C712 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 5B622C043C570EDF1AB4F829 /* Build configuration list for PBXProject "TypographyLab" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CD71ACA48355C251893A1C1E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A0D0229960A9EAE9C4A5C712 /* TypographyLab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3940078566A011D38505D9FA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49100368848F9997EC185598 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		68120A9821CBD1C73882086A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA75BFAD67D996A7D0B44E4C /* ColumnCanvas.swift in Sources */,
+				AA918C18B08DFE46FE8A39D6 /* ColumnLayoutView.swift in Sources */,
+				EA43948499EC94AE342D1EA4 /* ColumnLayoutViewModel.swift in Sources */,
+				34F592D977A111946A12444B /* ContentView.swift in Sources */,
+				8C2AF11029B722EDF812F246 /* CoreTextCanvas.swift in Sources */,
+				4FAE70AE7105A05CC7EF565F /* FontStyle.swift in Sources */,
+				E51C5EF96568C7FADAF503F6 /* GlyphCanvas.swift in Sources */,
+				0640DEAA656DE37ECBCFDB6A /* GlyphLabView.swift in Sources */,
+				6E73611C48FAE43F9383FEE2 /* GlyphLabViewModel.swift in Sources */,
+				256F93A77BE10006CF8BC4F4 /* GlyphMetrics.swift in Sources */,
+				6F8025BEDDB81914EC1687DD /* PathSampler.swift in Sources */,
+				4BB39AA95FC38A4912C85290 /* PathTextCanvas.swift in Sources */,
+				5F672889CB00DAE066F665B1 /* PathTextView.swift in Sources */,
+				97E37ABBB84073735DB0956D /* PathTextViewModel.swift in Sources */,
+				1F793CA8B4D56182FB42E609 /* TextStudioView.swift in Sources */,
+				DD3E899447031262C074F7F1 /* TextStudioViewModel.swift in Sources */,
+				9C7975289653DEE9F6FE9498 /* TypographyLabApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B080ABAD8712BBB71F441025 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TypographyLab/TypographyLab.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = TypographyLab/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.typographylab;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CA092D083305FE00A262B461 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TypographyLab/TypographyLab.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = TypographyLab/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.typographylab;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E51C739DDFF5068F0C5F85E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F3D33555777C39A8309D81ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5B622C043C570EDF1AB4F829 /* Build configuration list for PBXProject "TypographyLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E51C739DDFF5068F0C5F85E8 /* Debug */,
+				F3D33555777C39A8309D81ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D9195F2A9C22D9A3BB813D7F /* Build configuration list for PBXNativeTarget "TypographyLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B080ABAD8712BBB71F441025 /* Debug */,
+				CA092D083305FE00A262B461 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 170DD8408B15B1B083C667B7 /* Project object */;
+}
